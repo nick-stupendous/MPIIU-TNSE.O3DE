@@ -71,9 +71,9 @@ If you're tech-savvy and want to contribute:
 
 ```bash
 # Copy the project to your computer
-git clone https://github.com/nick-stupendous/Montauk-Philly-Indigo-Indie-Ultra---The-Nick-Stupendous-Experience.git
+git clone https://github.com/nick-stupendous/MPIIU-TNSE.O3DE
 
 # Move into the project folder
-cd Montauk-Philly-Indigo-Indie-Ultra---The-Nick-Stupendous-Experience
+cd MPIIU-TNSE.O3DE
 
 # More instructions coming as I build it!
